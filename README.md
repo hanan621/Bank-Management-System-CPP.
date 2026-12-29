@@ -1,4 +1,4 @@
-# Bank-Management-System-CPP.
+
 # 🏦 Bank Management System in C++
 
 Console-based banking application built with C++ using `vector`, `fstream`, `enum`, and file persistence.
